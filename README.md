@@ -39,9 +39,16 @@ for d in 0*/; do python "$d/run.py"; done
 portfolio-projects/
 ├── common/style.py          # 统一的图表视觉规范
 ├── 01…08_*/                 # 每个项目一个文件夹
+│   ├── notebook.ipynb       # 逐步演示（已带执行输出，可直接浏览）
 │   ├── run.py               # 一键复现：合成数据 → 分析 → 指标 → 图表
 │   ├── README.md            # 方法、假设与结果说明
 │   └── outputs/             # 运行产物（metrics.json、PNG）
+
+## 逐步演示（Notebook）
+
+每个项目目录下都有 `notebook.ipynb`，把流程拆成 Step 0–N：环境 → 数据 / 工具函数 →
+分析或建模 → 指标 → 每张图单独一步。cell 里保留了执行输出，所以即使不运行也能顺着读完；
+想自己跑一遍，`jupyter notebook notebook.ipynb` 即可（随机种子固定，结果一致）。
 └── requirements.txt
 ```
 
