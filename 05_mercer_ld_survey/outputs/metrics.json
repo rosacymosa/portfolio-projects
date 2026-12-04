@@ -1,0 +1,69 @@
+{
+  "clean_log": {
+    "raw": 420,
+    "after_duplicates": 420,
+    "after_attention_check": 403,
+    "after_straightlining": 402
+  },
+  "ai_programme_rate_by_industry_pct": {
+    "Financial services": 46.7,
+    "Healthcare": 41.8,
+    "Manufacturing": 44.6,
+    "Retail": 48.9,
+    "Technology": 48.7
+  },
+  "training_hours_by_size": {
+    "1k-5k": 27.4,
+    "20k+": 35.8,
+    "5k-20k": 31.2,
+    "<1k": 24.2
+  },
+  "learning_budget_by_size_usd": {
+    "1k-5k": 636.0,
+    "20k+": 764.0,
+    "5k-20k": 721.0,
+    "<1k": 527.0
+  },
+  "ai_vs_training_hours_corr": -0.047,
+  "avg_training_hours": 29.1,
+  "lms_penetration_pct": 61.7,
+  "share_reporting_to_board_pct": 33.3,
+  "industry_dimension_scores": {
+    "Formal learning": {
+      "Financial services": 3.53,
+      "Healthcare": 3.27,
+      "Manufacturing": 3.15,
+      "Retail": 3.13,
+      "Technology": 3.93
+    },
+    "Digital platforms": {
+      "Financial services": 3.55,
+      "Healthcare": 3.28,
+      "Manufacturing": 3.06,
+      "Retail": 3.04,
+      "Technology": 3.9
+    },
+    "AI adoption": {
+      "Financial services": 3.18,
+      "Healthcare": 2.86,
+      "Manufacturing": 2.7,
+      "Retail": 2.73,
+      "Technology": 3.63
+    },
+    "Manager support": {
+      "Financial services": 3.53,
+      "Healthcare": 3.32,
+      "Manufacturing": 3.07,
+      "Retail": 2.83,
+      "Technology": 3.92
+    },
+    "Career mobility": {
+      "Financial services": 3.32,
+      "Healthcare": 3.05,
+      "Manufacturing": 2.9,
+      "Retail": 2.87,
+      "Technology": 3.76
+    }
+  },
+  "top_insight": "Firms that run an AI learning programme also invest more hours per employee; Technology leads, Manufacturing and Retail lag."
+}

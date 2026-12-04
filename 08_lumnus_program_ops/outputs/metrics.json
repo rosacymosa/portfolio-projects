@@ -1,0 +1,16 @@
+{
+  "interns": 32,
+  "tracks": [
+    "Strategy",
+    "Marketing",
+    "Data science"
+  ],
+  "application_to_join_pct": 8.4,
+  "interview_to_offer_pct": 45.8,
+  "offer_acceptance_pct": 72.7,
+  "week8_retention_pct": 96.9,
+  "club_conversion_pct": 68.8,
+  "mean_attendance": 85.2,
+  "mean_deliverable_completion": 90.5,
+  "mean_satisfaction_5": 4.15
+}

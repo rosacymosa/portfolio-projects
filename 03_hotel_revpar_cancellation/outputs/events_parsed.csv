@@ -1,0 +1,401 @@
+event,event_date,attendance,revenue,center
+Corporate Gala 1,2024-07-19,219,11700,Grand Canal Shoppes
+Corporate Gala 2,2024-08-09,831,32700,Venetian Expo Hall A
+Corporate Gala 3,2024-12-27,208,9100,Palazzo Ballroom
+Corporate Gala 4,2024-12-03,274,10500,TAO Beach
+Corporate Gala 5,2024-12-10,347,10100,Gondola Rides
+Corporate Gala 6,2024-09-16,750,26200,Canyon Ranch Grill
+Corporate Gala 7,2024-12-03,515,24300,Grand Canal Shoppes
+Corporate Gala 8,2024-10-01,301,20700,Venetian Expo Hall A
+Corporate Gala 9,2024-06-27,631,32700,Palazzo Ballroom
+Corporate Gala 10,2024-09-17,408,15700,TAO Beach
+Corporate Gala 11,2024-06-06,725,19900,Gondola Rides
+Corporate Gala 12,2024-11-08,690,35400,Canyon Ranch Grill
+Corporate Gala 13,2024-11-06,425,13800,Grand Canal Shoppes
+Corporate Gala 14,2024-11-22,482,13600,Venetian Expo Hall A
+Corporate Gala 15,2024-06-08,262,6500,Palazzo Ballroom
+Corporate Gala 16,2024-11-13,877,13500,TAO Beach
+Corporate Gala 17,2024-08-25,612,14300,Gondola Rides
+Corporate Gala 18,2024-08-21,422,21500,Canyon Ranch Grill
+Corporate Gala 19,2024-09-13,515,38700,Grand Canal Shoppes
+Corporate Gala 20,2024-07-25,296,6800,Venetian Expo Hall A
+Corporate Gala 21,2024-08-07,629,10600,Palazzo Ballroom
+Corporate Gala 22,2024-07-25,759,23900,TAO Beach
+Corporate Gala 23,2024-12-11,203,34000,Gondola Rides
+Corporate Gala 24,2024-06-10,493,28500,Canyon Ranch Grill
+Corporate Gala 25,2024-06-07,214,4800,Grand Canal Shoppes
+Corporate Gala 26,2024-07-19,556,16100,Venetian Expo Hall A
+Corporate Gala 27,2024-10-10,892,13900,Palazzo Ballroom
+Corporate Gala 28,2024-10-07,578,24500,TAO Beach
+Corporate Gala 29,2024-12-10,230,19300,Gondola Rides
+Corporate Gala 30,2024-10-06,897,22100,Canyon Ranch Grill
+Corporate Gala 31,2024-09-16,569,19100,Grand Canal Shoppes
+Corporate Gala 32,2024-09-11,895,37900,Venetian Expo Hall A
+Corporate Gala 33,2024-09-02,407,15700,Palazzo Ballroom
+Corporate Gala 34,2024-10-15,244,25500,TAO Beach
+Corporate Gala 35,2024-06-02,161,12600,Gondola Rides
+Corporate Gala 36,2024-12-02,601,4200,Canyon Ranch Grill
+Corporate Gala 37,2024-06-09,272,18600,Grand Canal Shoppes
+Corporate Gala 38,2024-06-24,489,4400,Venetian Expo Hall A
+Corporate Gala 39,2024-06-20,422,20400,Palazzo Ballroom
+Corporate Gala 40,2024-10-16,659,9200,TAO Beach
+Corporate Gala 41,2024-11-22,564,17600,Gondola Rides
+Corporate Gala 42,2024-08-12,733,24300,Canyon Ranch Grill
+Corporate Gala 43,2024-07-08,293,19700,Grand Canal Shoppes
+Corporate Gala 44,2024-08-04,634,29300,Venetian Expo Hall A
+Corporate Gala 45,2024-08-03,453,14000,Palazzo Ballroom
+Corporate Gala 46,2024-08-06,174,8700,TAO Beach
+Corporate Gala 47,2024-11-15,556,11000,Gondola Rides
+Corporate Gala 48,2024-10-21,850,14000,Canyon Ranch Grill
+Corporate Gala 49,2024-06-27,818,24300,Grand Canal Shoppes
+Corporate Gala 50,2024-12-03,569,26300,Venetian Expo Hall A
+Corporate Gala 51,2024-07-06,555,17500,Palazzo Ballroom
+Corporate Gala 52,2024-09-06,478,14200,TAO Beach
+Corporate Gala 53,2024-09-17,517,22100,Gondola Rides
+Corporate Gala 54,2024-07-01,652,37000,Canyon Ranch Grill
+Corporate Gala 55,2024-10-07,482,21400,Grand Canal Shoppes
+Corporate Gala 56,2024-08-04,788,17800,Venetian Expo Hall A
+Corporate Gala 57,2024-06-22,162,12600,Palazzo Ballroom
+Corporate Gala 58,2024-08-23,683,26100,TAO Beach
+Corporate Gala 59,2024-09-18,808,36500,Gondola Rides
+Corporate Gala 60,2024-11-14,314,8900,Canyon Ranch Grill
+Corporate Gala 61,2024-08-18,290,26800,Grand Canal Shoppes
+Corporate Gala 62,2024-11-22,413,8500,Venetian Expo Hall A
+Corporate Gala 63,2024-12-06,639,37500,Palazzo Ballroom
+Corporate Gala 64,2024-12-16,452,11300,TAO Beach
+Corporate Gala 65,2024-11-12,386,18000,Gondola Rides
+Corporate Gala 66,2024-06-04,433,25300,Canyon Ranch Grill
+Corporate Gala 67,2024-08-02,384,6100,Grand Canal Shoppes
+Corporate Gala 68,2024-06-07,588,17300,Venetian Expo Hall A
+Corporate Gala 69,2024-06-16,839,36600,Palazzo Ballroom
+Corporate Gala 70,2024-12-07,772,9300,TAO Beach
+Corporate Gala 71,2024-08-04,743,6600,Gondola Rides
+Corporate Gala 72,2024-09-05,844,11900,Canyon Ranch Grill
+Corporate Gala 73,2024-09-26,545,35400,Grand Canal Shoppes
+Corporate Gala 74,2024-12-04,642,32000,Venetian Expo Hall A
+Corporate Gala 75,2024-11-01,844,27900,Palazzo Ballroom
+Corporate Gala 76,2024-07-09,358,16800,TAO Beach
+Corporate Gala 77,2024-12-07,308,24200,Gondola Rides
+Corporate Gala 78,2024-10-26,742,33800,Canyon Ranch Grill
+Corporate Gala 79,2024-08-23,650,22400,Grand Canal Shoppes
+Corporate Gala 80,2024-11-27,735,34200,Venetian Expo Hall A
+Corporate Gala 81,2024-12-17,337,36000,Palazzo Ballroom
+Corporate Gala 82,2024-11-03,169,11800,TAO Beach
+Corporate Gala 83,2024-09-25,726,10400,Gondola Rides
+Corporate Gala 84,2024-10-03,184,18000,Canyon Ranch Grill
+Corporate Gala 85,2024-09-20,220,25400,Grand Canal Shoppes
+Corporate Gala 86,2024-10-15,155,30700,Venetian Expo Hall A
+Corporate Gala 87,2024-06-23,665,4700,Palazzo Ballroom
+Corporate Gala 88,2024-09-25,177,25600,TAO Beach
+Corporate Gala 89,2024-06-24,296,21600,Gondola Rides
+Corporate Gala 90,2024-10-09,373,8800,Canyon Ranch Grill
+Corporate Gala 91,2024-12-20,386,8300,Grand Canal Shoppes
+Corporate Gala 92,2024-09-23,776,10400,Venetian Expo Hall A
+Corporate Gala 93,2024-10-02,487,28200,Palazzo Ballroom
+Corporate Gala 94,2024-06-14,310,10500,TAO Beach
+Corporate Gala 95,2024-11-02,729,14200,Gondola Rides
+Corporate Gala 96,2024-11-24,880,17400,Canyon Ranch Grill
+Corporate Gala 97,2024-12-21,823,39500,Grand Canal Shoppes
+Corporate Gala 98,2024-12-22,429,39500,Venetian Expo Hall A
+Corporate Gala 99,2024-12-14,221,38200,Palazzo Ballroom
+Corporate Gala 100,2024-10-06,292,10800,TAO Beach
+Corporate Gala 101,2024-09-19,318,38700,Gondola Rides
+Corporate Gala 102,2024-06-18,646,24600,Canyon Ranch Grill
+Corporate Gala 103,2024-11-24,501,13800,Grand Canal Shoppes
+Corporate Gala 104,2024-08-24,711,6100,Venetian Expo Hall A
+Corporate Gala 105,2024-12-06,382,33200,Palazzo Ballroom
+Corporate Gala 106,2024-10-16,230,34100,TAO Beach
+Corporate Gala 107,2024-09-11,644,5200,Gondola Rides
+Corporate Gala 108,2024-09-16,615,27300,Canyon Ranch Grill
+Corporate Gala 109,2024-09-04,302,26000,Grand Canal Shoppes
+Corporate Gala 110,2024-06-21,632,38600,Venetian Expo Hall A
+Corporate Gala 111,2024-06-18,282,24700,Palazzo Ballroom
+Corporate Gala 112,2024-11-18,761,18100,TAO Beach
+Corporate Gala 113,2024-09-15,398,19900,Gondola Rides
+Corporate Gala 114,2024-07-15,797,27100,Canyon Ranch Grill
+Corporate Gala 115,2024-09-18,275,34400,Grand Canal Shoppes
+Corporate Gala 116,2024-08-05,396,12100,Venetian Expo Hall A
+Corporate Gala 117,2024-08-09,463,37600,Palazzo Ballroom
+Corporate Gala 118,2024-11-18,798,8500,TAO Beach
+Corporate Gala 119,2024-11-09,721,29200,Gondola Rides
+Corporate Gala 120,2024-12-06,279,30900,Canyon Ranch Grill
+Corporate Gala 121,2024-12-26,798,37400,Grand Canal Shoppes
+Corporate Gala 122,2024-06-14,333,16200,Venetian Expo Hall A
+Corporate Gala 123,2024-10-05,740,9200,Palazzo Ballroom
+Corporate Gala 124,2024-07-02,444,33700,TAO Beach
+Corporate Gala 125,2024-06-10,789,12900,Gondola Rides
+Corporate Gala 126,2024-08-24,842,8900,Canyon Ranch Grill
+Corporate Gala 127,2024-06-04,864,13400,Grand Canal Shoppes
+Corporate Gala 128,2024-06-23,327,8400,Venetian Expo Hall A
+Corporate Gala 129,2024-10-06,769,37300,Palazzo Ballroom
+Corporate Gala 130,2024-08-24,718,28900,TAO Beach
+Corporate Gala 131,2024-09-04,543,29600,Gondola Rides
+Corporate Gala 132,2024-08-27,443,28800,Canyon Ranch Grill
+Corporate Gala 133,2024-09-15,386,30100,Grand Canal Shoppes
+Corporate Gala 134,2024-11-25,604,19000,Venetian Expo Hall A
+Corporate Gala 135,2024-08-20,511,26300,Palazzo Ballroom
+Corporate Gala 136,2024-07-17,527,20800,TAO Beach
+Corporate Gala 137,2024-12-11,576,4200,Gondola Rides
+Corporate Gala 138,2024-11-22,854,22700,Canyon Ranch Grill
+Corporate Gala 139,2024-10-18,428,13800,Grand Canal Shoppes
+Corporate Gala 140,2024-07-15,712,5200,Venetian Expo Hall A
+Corporate Gala 141,2024-06-14,263,22800,Palazzo Ballroom
+Corporate Gala 142,2024-09-08,566,13700,TAO Beach
+Corporate Gala 143,2024-10-17,254,7500,Gondola Rides
+Corporate Gala 144,2024-08-04,426,10700,Canyon Ranch Grill
+Corporate Gala 145,2024-11-10,297,38800,Grand Canal Shoppes
+Corporate Gala 146,2024-12-23,371,19700,Venetian Expo Hall A
+Corporate Gala 147,2024-10-19,266,18700,Palazzo Ballroom
+Corporate Gala 148,2024-08-21,365,29100,TAO Beach
+Corporate Gala 149,2024-06-01,569,25400,Gondola Rides
+Corporate Gala 150,2024-10-08,274,37200,Canyon Ranch Grill
+Corporate Gala 151,2024-07-17,564,36400,Grand Canal Shoppes
+Corporate Gala 152,2024-09-22,891,18900,Venetian Expo Hall A
+Corporate Gala 153,2024-06-25,566,39300,Palazzo Ballroom
+Corporate Gala 154,2024-06-07,841,19400,TAO Beach
+Corporate Gala 155,2024-09-03,826,21900,Gondola Rides
+Corporate Gala 156,2024-10-13,635,21400,Canyon Ranch Grill
+Corporate Gala 157,2024-06-04,338,22300,Grand Canal Shoppes
+Corporate Gala 158,2024-08-11,361,19300,Venetian Expo Hall A
+Corporate Gala 159,2024-11-21,656,22100,Palazzo Ballroom
+Corporate Gala 160,2024-06-01,708,18400,TAO Beach
+Corporate Gala 161,2024-12-25,627,14600,Gondola Rides
+Corporate Gala 162,2024-09-05,550,4300,Canyon Ranch Grill
+Corporate Gala 163,2024-06-16,612,11700,Grand Canal Shoppes
+Corporate Gala 164,2024-12-09,369,32000,Venetian Expo Hall A
+Corporate Gala 165,2024-10-25,712,12400,Palazzo Ballroom
+Corporate Gala 166,2024-09-06,399,14400,TAO Beach
+Corporate Gala 167,2024-12-26,755,4300,Gondola Rides
+Corporate Gala 168,2024-09-21,736,38000,Canyon Ranch Grill
+Corporate Gala 169,2024-11-10,667,10600,Grand Canal Shoppes
+Corporate Gala 170,2024-07-23,661,9600,Venetian Expo Hall A
+Corporate Gala 171,2024-11-20,150,38600,Palazzo Ballroom
+Corporate Gala 172,2024-07-10,734,7200,TAO Beach
+Corporate Gala 173,2024-07-15,174,30600,Gondola Rides
+Corporate Gala 174,2024-09-14,728,17100,Canyon Ranch Grill
+Corporate Gala 175,2024-08-12,598,29400,Grand Canal Shoppes
+Corporate Gala 176,2024-07-07,559,22500,Venetian Expo Hall A
+Corporate Gala 177,2024-06-04,450,30400,Palazzo Ballroom
+Corporate Gala 178,2024-06-19,189,10200,TAO Beach
+Corporate Gala 179,2024-09-07,224,15100,Gondola Rides
+Corporate Gala 180,2024-09-09,549,15200,Canyon Ranch Grill
+Corporate Gala 181,2024-08-21,200,5200,Grand Canal Shoppes
+Corporate Gala 182,2024-08-06,853,27500,Venetian Expo Hall A
+Corporate Gala 183,2024-12-05,228,34600,Palazzo Ballroom
+Corporate Gala 184,2024-08-22,187,32700,TAO Beach
+Corporate Gala 185,2024-09-18,184,5500,Gondola Rides
+Corporate Gala 186,2024-06-27,343,8500,Canyon Ranch Grill
+Corporate Gala 187,2024-10-01,151,22600,Grand Canal Shoppes
+Corporate Gala 188,2024-06-25,593,16000,Venetian Expo Hall A
+Corporate Gala 189,2024-09-21,357,21100,Palazzo Ballroom
+Corporate Gala 190,2024-06-03,323,27000,TAO Beach
+Corporate Gala 191,2024-12-27,207,28900,Gondola Rides
+Corporate Gala 192,2024-07-19,379,25300,Canyon Ranch Grill
+Corporate Gala 193,2024-08-03,548,18700,Grand Canal Shoppes
+Corporate Gala 194,2024-09-06,526,25000,Venetian Expo Hall A
+Corporate Gala 195,2024-11-15,729,5800,Palazzo Ballroom
+Corporate Gala 196,2024-08-13,448,30800,TAO Beach
+Corporate Gala 197,2024-08-10,582,26600,Gondola Rides
+Corporate Gala 198,2024-12-10,787,6600,Canyon Ranch Grill
+Corporate Gala 199,2024-12-04,887,4600,Grand Canal Shoppes
+Corporate Gala 200,2024-09-02,692,28800,Venetian Expo Hall A
+Corporate Gala 201,2024-11-06,476,35000,Palazzo Ballroom
+Corporate Gala 202,2024-12-21,642,30400,TAO Beach
+Corporate Gala 203,2024-09-19,724,37300,Gondola Rides
+Corporate Gala 204,2024-07-15,244,13800,Canyon Ranch Grill
+Corporate Gala 205,2024-06-19,230,8700,Grand Canal Shoppes
+Corporate Gala 206,2024-10-09,378,4500,Venetian Expo Hall A
+Corporate Gala 207,2024-06-26,586,14500,Palazzo Ballroom
+Corporate Gala 208,2024-12-24,515,36200,TAO Beach
+Corporate Gala 209,2024-07-14,298,30900,Gondola Rides
+Corporate Gala 210,2024-10-09,270,18700,Canyon Ranch Grill
+Corporate Gala 211,2024-09-25,476,38500,Grand Canal Shoppes
+Corporate Gala 212,2024-07-03,337,33200,Venetian Expo Hall A
+Corporate Gala 213,2024-11-22,495,19300,Palazzo Ballroom
+Corporate Gala 214,2024-11-01,792,20400,TAO Beach
+Corporate Gala 215,2024-10-18,155,9200,Gondola Rides
+Corporate Gala 216,2024-09-16,774,36600,Canyon Ranch Grill
+Corporate Gala 217,2024-07-04,518,28600,Grand Canal Shoppes
+Corporate Gala 218,2024-10-11,529,31600,Venetian Expo Hall A
+Corporate Gala 219,2024-08-17,234,18700,Palazzo Ballroom
+Corporate Gala 220,2024-10-14,359,6400,TAO Beach
+Corporate Gala 221,2024-08-21,303,15700,Gondola Rides
+Corporate Gala 222,2024-07-27,572,35600,Canyon Ranch Grill
+Corporate Gala 223,2024-09-04,549,38800,Grand Canal Shoppes
+Corporate Gala 224,2024-11-10,673,29400,Venetian Expo Hall A
+Corporate Gala 225,2024-07-25,568,11500,Palazzo Ballroom
+Corporate Gala 226,2024-11-08,161,36300,TAO Beach
+Corporate Gala 227,2024-06-16,175,18100,Gondola Rides
+Corporate Gala 228,2024-12-14,470,28400,Canyon Ranch Grill
+Corporate Gala 229,2024-06-08,390,4100,Grand Canal Shoppes
+Corporate Gala 230,2024-06-08,498,36000,Venetian Expo Hall A
+Corporate Gala 231,2024-06-10,433,12700,Palazzo Ballroom
+Corporate Gala 232,2024-11-11,822,23000,TAO Beach
+Corporate Gala 233,2024-07-27,325,26900,Gondola Rides
+Corporate Gala 234,2024-07-03,388,35300,Canyon Ranch Grill
+Corporate Gala 235,2024-09-18,619,22500,Grand Canal Shoppes
+Corporate Gala 236,2024-10-02,691,11800,Venetian Expo Hall A
+Corporate Gala 237,2024-10-18,723,12800,Palazzo Ballroom
+Corporate Gala 238,2024-09-22,154,11300,TAO Beach
+Corporate Gala 239,2024-07-21,869,29700,Gondola Rides
+Corporate Gala 240,2024-12-09,737,23500,Canyon Ranch Grill
+Corporate Gala 241,2024-12-26,774,13000,Grand Canal Shoppes
+Corporate Gala 242,2024-12-22,676,25200,Venetian Expo Hall A
+Corporate Gala 243,2024-10-07,294,21500,Palazzo Ballroom
+Corporate Gala 244,2024-12-06,378,23300,TAO Beach
+Corporate Gala 245,2024-11-16,740,33000,Gondola Rides
+Corporate Gala 246,2024-07-19,508,7100,Canyon Ranch Grill
+Corporate Gala 247,2024-09-20,763,14500,Grand Canal Shoppes
+Corporate Gala 248,2024-12-07,579,36400,Venetian Expo Hall A
+Corporate Gala 249,2024-06-26,528,15000,Palazzo Ballroom
+Corporate Gala 250,2024-09-06,636,21400,TAO Beach
+Corporate Gala 251,2024-12-10,324,39000,Gondola Rides
+Corporate Gala 252,2024-07-07,685,35200,Canyon Ranch Grill
+Corporate Gala 253,2024-12-13,414,26300,Grand Canal Shoppes
+Corporate Gala 254,2024-11-26,262,22000,Venetian Expo Hall A
+Corporate Gala 255,2024-11-20,303,33400,Palazzo Ballroom
+Corporate Gala 256,2024-09-23,666,21100,TAO Beach
+Corporate Gala 257,2024-06-20,620,9400,Gondola Rides
+Corporate Gala 258,2024-09-02,352,36100,Canyon Ranch Grill
+Corporate Gala 259,2024-12-03,495,6200,Grand Canal Shoppes
+Corporate Gala 260,2024-10-22,567,9900,Venetian Expo Hall A
+Corporate Gala 261,2024-11-02,383,15500,Palazzo Ballroom
+Corporate Gala 262,2024-12-19,762,8300,TAO Beach
+Corporate Gala 263,2024-09-24,359,39000,Gondola Rides
+Corporate Gala 264,2024-09-18,296,30200,Canyon Ranch Grill
+Corporate Gala 265,2024-08-05,625,26800,Grand Canal Shoppes
+Corporate Gala 266,2024-07-27,292,37300,Venetian Expo Hall A
+Corporate Gala 267,2024-09-10,559,29000,Palazzo Ballroom
+Corporate Gala 268,2024-06-05,452,26100,TAO Beach
+Corporate Gala 269,2024-06-17,454,11200,Gondola Rides
+Corporate Gala 270,2024-06-09,256,35100,Canyon Ranch Grill
+Corporate Gala 271,2024-12-07,539,14100,Grand Canal Shoppes
+Corporate Gala 272,2024-09-13,817,11100,Venetian Expo Hall A
+Corporate Gala 273,2024-10-14,297,16600,Palazzo Ballroom
+Corporate Gala 274,2024-11-12,604,26100,TAO Beach
+Corporate Gala 275,2024-08-24,858,16800,Gondola Rides
+Corporate Gala 276,2024-06-14,699,7600,Canyon Ranch Grill
+Corporate Gala 277,2024-07-23,553,17300,Grand Canal Shoppes
+Corporate Gala 278,2024-12-27,435,30800,Venetian Expo Hall A
+Corporate Gala 279,2024-11-21,230,28200,Palazzo Ballroom
+Corporate Gala 280,2024-12-04,873,33900,TAO Beach
+Corporate Gala 281,2024-10-13,319,28700,Gondola Rides
+Corporate Gala 282,2024-08-21,206,5300,Canyon Ranch Grill
+Corporate Gala 283,2024-08-25,480,4000,Grand Canal Shoppes
+Corporate Gala 284,2024-12-23,780,22900,Venetian Expo Hall A
+Corporate Gala 285,2024-06-11,156,32500,Palazzo Ballroom
+Corporate Gala 286,2024-12-18,340,33300,TAO Beach
+Corporate Gala 287,2024-10-18,700,27200,Gondola Rides
+Corporate Gala 288,2024-07-14,842,28600,Canyon Ranch Grill
+Corporate Gala 289,2024-11-18,715,18200,Grand Canal Shoppes
+Corporate Gala 290,2024-10-21,543,21100,Venetian Expo Hall A
+Corporate Gala 291,2024-12-23,592,28200,Palazzo Ballroom
+Corporate Gala 292,2024-10-25,607,36000,TAO Beach
+Corporate Gala 293,2024-09-26,719,17000,Gondola Rides
+Corporate Gala 294,2024-09-21,325,39000,Canyon Ranch Grill
+Corporate Gala 295,2024-07-23,692,11300,Grand Canal Shoppes
+Corporate Gala 296,2024-09-15,818,13100,Venetian Expo Hall A
+Corporate Gala 297,2024-09-16,855,34400,Palazzo Ballroom
+Corporate Gala 298,2024-08-23,264,9800,TAO Beach
+Corporate Gala 299,2024-12-18,278,21800,Gondola Rides
+Corporate Gala 300,2024-10-09,726,27000,Canyon Ranch Grill
+Corporate Gala 301,2024-06-20,187,9700,Grand Canal Shoppes
+Corporate Gala 302,2024-06-23,699,19200,Venetian Expo Hall A
+Corporate Gala 303,2024-12-20,455,14600,Palazzo Ballroom
+Corporate Gala 304,2024-07-19,797,6300,TAO Beach
+Corporate Gala 305,2024-11-25,706,24500,Gondola Rides
+Corporate Gala 306,2024-06-24,739,9800,Canyon Ranch Grill
+Corporate Gala 307,2024-10-09,623,30600,Grand Canal Shoppes
+Corporate Gala 308,2024-06-03,247,33200,Venetian Expo Hall A
+Corporate Gala 309,2024-10-11,507,15200,Palazzo Ballroom
+Corporate Gala 310,2024-12-06,245,4900,TAO Beach
+Corporate Gala 311,2024-09-22,296,36800,Gondola Rides
+Corporate Gala 312,2024-09-15,327,29500,Canyon Ranch Grill
+Corporate Gala 313,2024-08-22,803,11000,Grand Canal Shoppes
+Corporate Gala 314,2024-06-14,384,19600,Venetian Expo Hall A
+Corporate Gala 315,2024-11-07,852,11100,Palazzo Ballroom
+Corporate Gala 316,2024-06-19,515,26400,TAO Beach
+Corporate Gala 317,2024-07-22,875,35900,Gondola Rides
+Corporate Gala 318,2024-11-03,490,39200,Canyon Ranch Grill
+Corporate Gala 319,2024-10-23,344,25900,Grand Canal Shoppes
+Corporate Gala 320,2024-09-01,620,32300,Venetian Expo Hall A
+Corporate Gala 321,2024-08-07,434,35600,Palazzo Ballroom
+Corporate Gala 322,2024-06-19,875,19200,TAO Beach
+Corporate Gala 323,2024-09-01,792,25500,Gondola Rides
+Corporate Gala 324,2024-11-20,676,36300,Canyon Ranch Grill
+Corporate Gala 325,2024-10-02,751,26500,Grand Canal Shoppes
+Corporate Gala 326,2024-11-04,520,34800,Venetian Expo Hall A
+Corporate Gala 327,2024-06-05,242,22700,Palazzo Ballroom
+Corporate Gala 328,2024-09-19,152,9500,TAO Beach
+Corporate Gala 329,2024-10-23,408,10800,Gondola Rides
+Corporate Gala 330,2024-09-11,387,4600,Canyon Ranch Grill
+Corporate Gala 331,2024-07-08,823,27700,Grand Canal Shoppes
+Corporate Gala 332,2024-09-21,495,28800,Venetian Expo Hall A
+Corporate Gala 333,2024-09-14,705,22700,Palazzo Ballroom
+Corporate Gala 334,2024-07-04,430,30900,TAO Beach
+Corporate Gala 335,2024-06-07,822,23200,Gondola Rides
+Corporate Gala 336,2024-11-09,708,29000,Canyon Ranch Grill
+Corporate Gala 337,2024-10-03,553,17700,Grand Canal Shoppes
+Corporate Gala 338,2024-12-02,684,11700,Venetian Expo Hall A
+Corporate Gala 339,2024-07-09,876,26800,Palazzo Ballroom
+Corporate Gala 340,2024-08-04,334,36700,TAO Beach
+Corporate Gala 341,2024-11-13,879,34200,Gondola Rides
+Corporate Gala 342,2024-10-25,543,17100,Canyon Ranch Grill
+Corporate Gala 343,2024-10-03,873,14900,Grand Canal Shoppes
+Corporate Gala 344,2024-10-03,636,37600,Venetian Expo Hall A
+Corporate Gala 345,2024-11-20,721,31900,Palazzo Ballroom
+Corporate Gala 346,2024-12-21,167,11500,TAO Beach
+Corporate Gala 347,2024-08-24,580,29400,Gondola Rides
+Corporate Gala 348,2024-09-15,720,39200,Canyon Ranch Grill
+Corporate Gala 349,2024-06-25,549,27900,Grand Canal Shoppes
+Corporate Gala 350,2024-06-26,844,16200,Venetian Expo Hall A
+Corporate Gala 351,2024-09-05,368,21600,Palazzo Ballroom
+Corporate Gala 352,2024-08-10,741,14000,TAO Beach
+Corporate Gala 353,2024-09-14,617,16900,Gondola Rides
+Corporate Gala 354,2024-09-08,339,38400,Canyon Ranch Grill
+Corporate Gala 355,2024-09-06,228,36900,Grand Canal Shoppes
+Corporate Gala 356,2024-09-07,208,23600,Venetian Expo Hall A
+Corporate Gala 357,2024-06-15,311,37200,Palazzo Ballroom
+Corporate Gala 358,2024-09-21,420,39600,TAO Beach
+Corporate Gala 359,2024-12-05,794,12100,Gondola Rides
+Corporate Gala 360,2024-12-25,302,37100,Canyon Ranch Grill
+Corporate Gala 361,2024-08-05,384,13100,Grand Canal Shoppes
+Corporate Gala 362,2024-09-07,160,25700,Venetian Expo Hall A
+Corporate Gala 363,2024-12-10,727,17400,Palazzo Ballroom
+Corporate Gala 364,2024-06-25,601,4900,TAO Beach
+Corporate Gala 365,2024-11-27,223,21200,Gondola Rides
+Corporate Gala 366,2024-11-13,277,34000,Canyon Ranch Grill
+Corporate Gala 367,2024-08-17,619,26300,Grand Canal Shoppes
+Corporate Gala 368,2024-10-25,723,26200,Venetian Expo Hall A
+Corporate Gala 369,2024-09-04,468,13000,Palazzo Ballroom
+Corporate Gala 370,2024-12-16,815,23800,TAO Beach
+Corporate Gala 371,2024-06-14,897,6000,Gondola Rides
+Corporate Gala 372,2024-08-02,815,17700,Canyon Ranch Grill
+Corporate Gala 373,2024-09-23,360,13300,Grand Canal Shoppes
+Corporate Gala 374,2024-09-06,416,22500,Venetian Expo Hall A
+Corporate Gala 375,2024-11-21,655,15000,Palazzo Ballroom
+Corporate Gala 376,2024-06-23,532,7700,TAO Beach
+Corporate Gala 377,2024-06-07,251,35000,Gondola Rides
+Corporate Gala 378,2024-12-20,325,13400,Canyon Ranch Grill
+Corporate Gala 379,2024-08-16,310,14800,Grand Canal Shoppes
+Corporate Gala 380,2024-07-24,730,5100,Venetian Expo Hall A
+Corporate Gala 381,2024-06-11,822,37400,Palazzo Ballroom
+Corporate Gala 382,2024-08-04,174,34500,TAO Beach
+Corporate Gala 383,2024-07-27,207,18700,Gondola Rides
+Corporate Gala 384,2024-07-19,502,7800,Canyon Ranch Grill
+Corporate Gala 385,2024-08-03,182,21200,Grand Canal Shoppes
+Corporate Gala 386,2024-10-26,897,11000,Venetian Expo Hall A
+Corporate Gala 387,2024-12-04,260,5800,Palazzo Ballroom
+Corporate Gala 388,2024-12-24,881,37800,TAO Beach
+Corporate Gala 389,2024-09-26,862,10600,Gondola Rides
+Corporate Gala 390,2024-12-10,857,28400,Canyon Ranch Grill
+Corporate Gala 391,2024-11-23,601,37800,Grand Canal Shoppes
+Corporate Gala 392,2024-08-22,633,33100,Venetian Expo Hall A
+Corporate Gala 393,2024-12-13,286,28000,Palazzo Ballroom
+Corporate Gala 394,2024-10-15,381,26200,TAO Beach
+Corporate Gala 395,2024-08-19,389,5700,Gondola Rides
+Corporate Gala 396,2024-08-12,548,12300,Canyon Ranch Grill
+Corporate Gala 397,2024-08-08,655,17500,Grand Canal Shoppes
+Corporate Gala 398,2024-09-15,712,34800,Venetian Expo Hall A
+Corporate Gala 399,2024-06-25,619,9500,Palazzo Ballroom
+Corporate Gala 400,2024-06-20,686,39400,TAO Beach

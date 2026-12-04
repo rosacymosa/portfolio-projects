@@ -1,0 +1,36 @@
+{
+  "OLS": {
+    "cv_mse": 6358.7,
+    "cv_r2": 0.762,
+    "n_features": 11
+  },
+  "Ridge": {
+    "cv_mse": 6358.7,
+    "cv_r2": 0.762,
+    "n_features": 11
+  },
+  "LASSO": {
+    "cv_mse": 6358.6,
+    "cv_r2": 0.762,
+    "n_features": 11
+  },
+  "Stepwise": {
+    "cv_mse": 6354.0,
+    "cv_r2": 0.762,
+    "n_features": 9
+  },
+  "lasso_nonzero_features": 11,
+  "stepwise_selected": [
+    "log_income",
+    "age",
+    "married",
+    "log_home_value",
+    "kids",
+    "owns_home",
+    "education",
+    "dual_income",
+    "region_NE"
+  ],
+  "ols_r2_full_sample": 0.763,
+  "best_model": "Stepwise"
+}

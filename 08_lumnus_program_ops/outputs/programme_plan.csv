@@ -1,0 +1,11 @@
+task,start,duration,track,owner,end
+Applications & screening,0.0,2.0,Programme,Recruiting lead,2.0
+Interviews & offers,1.5,1.5,Programme,Recruiting lead,3.0
+Consulting fundamentals,2.0,2.0,All tracks,Training team,4.0
+Strategy track workshop,3.0,2.0,Strategy,Track lead,5.0
+Marketing track workshop,3.0,2.0,Marketing,Track lead,5.0
+Data science bootcamp,3.0,2.5,Data science,Track lead,5.5
+Live client project,5.0,2.5,All tracks,Mentors,7.5
+Mid-point review,5.0,0.5,Programme,Programme manager,5.5
+Final presentations,7.0,1.0,All tracks,Partners,8.0
+Feedback & conversion,7.5,0.5,Programme,Programme manager,8.0

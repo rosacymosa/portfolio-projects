@@ -1,0 +1,41 @@
+{
+  "n_observations": 104,
+  "sample": "1997-01-01 → 2022-10-01",
+  "selected_order_aic": 1,
+  "adf_tests": {
+    "fed_funds_rate": {
+      "adf_stat": -2.388,
+      "p_value": 0.1452
+    },
+    "gdp_growth": {
+      "adf_stat": -3.973,
+      "p_value": 0.0016
+    },
+    "unemployment": {
+      "adf_stat": -2.292,
+      "p_value": 0.1746
+    },
+    "d_fed_funds": {
+      "adf_stat": -10.928,
+      "p_value": 0.0
+    }
+  },
+  "granger_p_values": {
+    "gdp_growth": {
+      "lag1": 0.6877,
+      "lag2": 0.6821,
+      "lag3": 0.5249,
+      "lag4": 0.2286
+    },
+    "unemployment": {
+      "lag1": 0.0074,
+      "lag2": 0.005,
+      "lag3": 0.0134,
+      "lag4": 0.0352
+    }
+  },
+  "gdp_peak_response_quarter": 8,
+  "gdp_peak_response": -0.322,
+  "unemployment_peak_quarter": 7,
+  "unemployment_peak_response": 0.681
+}

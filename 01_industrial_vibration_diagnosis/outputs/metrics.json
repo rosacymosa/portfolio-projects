@@ -1,0 +1,28 @@
+{
+  "random_forest": {
+    "macro_recall": 0.801,
+    "macro_f1": 0.8,
+    "macro_precision": 0.803,
+    "auc_ovr": 0.973
+  },
+  "hgb": {
+    "macro_recall": 0.813,
+    "macro_f1": 0.813,
+    "macro_precision": 0.814,
+    "auc_ovr": null
+  },
+  "false_alarm_rate": {
+    "random_forest": 0.015,
+    "hgb": 0.061
+  },
+  "n_train": 924,
+  "n_test": 396,
+  "per_class_recall": {
+    "normal": 0.985,
+    "imbalance": 0.773,
+    "looseness": 0.667,
+    "gear_wear": 0.955,
+    "bearing_outer": 0.742,
+    "bearing_inner": 0.682
+  }
+}
